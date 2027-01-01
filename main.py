@@ -13,6 +13,7 @@ from src.abstention_experiment import run_confidence_abstention
 from src.random_experiment import run_random_abstention
 from src.final_experiment import run_final_experiment
 from src.analysis_experiment import run_analysis
+from src.final_validation import run_final_validation
 
 
 def run_validation(dataset_path):
@@ -135,7 +136,8 @@ def main():
             "confidence",
             "random",
             "test",
-            "analysis"
+            "analysis",
+            "verify"
         ],
         default="validate"
     )
@@ -147,6 +149,14 @@ def main():
     )
 
     args = parser.parse_args()
+
+    if args.stage == "verify":
+        status = run_final_validation()
+
+        if status == "failed":
+            raise SystemExit(1)
+
+        return
 
     if args.stage == "analysis":
         run_analysis()
