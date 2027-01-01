@@ -10,6 +10,7 @@ from src.preprocessing import preprocess_dataset
 from src.splitting import split_dataset, generate_split_report
 from src.experiment import run_training
 from src.abstention_experiment import run_confidence_abstention
+from src.random_experiment import run_random_abstention
 
 
 def run_validation(dataset_path):
@@ -129,12 +130,17 @@ def main():
             "validate",
             "preprocess",
             "train",
-            "confidence"
+            "confidence",
+            "random"
         ],
         default="validate"
     )
 
     args = parser.parse_args()
+
+    if args.stage == "random":
+        run_random_abstention()
+        return
 
     if args.stage == "confidence":
         run_confidence_abstention()
