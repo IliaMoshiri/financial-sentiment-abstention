@@ -138,6 +138,12 @@ def main():
         default="validate"
     )
 
+    parser.add_argument(
+        "--model",
+        default="models/baseline_pipeline.joblib",
+        help="Path to the frozen trained model"
+    )
+
     args = parser.parse_args()
 
     if args.stage == "test":

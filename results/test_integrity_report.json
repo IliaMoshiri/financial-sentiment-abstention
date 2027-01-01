@@ -1,0 +1,39 @@
+{
+    "model_path": "models\\baseline_pipeline.joblib",
+    "model_sha256": "29c1592af27c660db76365897d7d48997b253d71a9147633ddea0ac9f7ac1c11",
+    "dataset_sha256": "bb1b4df6de05d50b146f87a9d4d024b69f947066445f2384f014c3564c1612c8",
+    "train_sha256": "0221206c0f1924971439bcfc8bc011de2e251699fafe98912bfcb8b5abac6d6f",
+    "validation_sha256": "b7fe9d3d23a8bd4d62a9470c4dea9c4ef6c93e380a9bb0e75672a80fff638526",
+    "test_sha256": "670d88e3fb9334f240f5772571284077cea798265be200071036605bbeca63d8",
+    "split_assignments_sha256": "4251c651f6d5d721d15b457a50f008fe5c327eaf1331538386eef426147e200c",
+    "model_report_sha256": "cfff339b8326ef242e1590617d626f13da11ee4c424142127221be58e9e51790",
+    "split_report_sha256": "d3ee6674cadad245e7fd843301b063a536901149c14b012cd4a0bc22c2e21536",
+    "validation_predictions_sha256": "9ea0a2e0d0e39ac8b1e7c1a4c88c1717912de7bae4f23326dbcb4f2f0ff309cb",
+    "validation_confidence_report_sha256": "ccbd12d796dcaaebd9936331dce1a3dffe62fd02b7e56a6b5104f3d9216892be",
+    "validation_random_report_sha256": "9ede4c084000462a5f1a1a72e6b44d0b1bc6c7b93afe6f382781db49d0edc32e",
+    "checks": {
+        "raw_dataset_verified": true,
+        "train_and_validation_hashes_verified": true,
+        "split_assignments_verified": true,
+        "split_reconstruction_verified": true,
+        "no_sample_or_sentence_overlap": true,
+        "model_configuration_verified": true,
+        "validation_predictions_reproduced": true,
+        "abstention_settings_verified": true
+    },
+    "library_versions": {
+        "python": "3.14.0",
+        "numpy": "2.6.0",
+        "pandas": "3.1.2",
+        "scikit-learn": "1.10.0",
+        "scipy": "1.18.1",
+        "joblib": "1.6.0"
+    },
+    "experiment_settings": {
+        "abstention_rate": 0.2,
+        "random_repetitions": 100,
+        "master_seed": 42,
+        "random_generator": "PCG64",
+        "confidence_tie_breaker": "sample_id ascending"
+    }
+}

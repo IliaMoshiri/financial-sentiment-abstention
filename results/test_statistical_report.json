@@ -1,0 +1,42 @@
+{
+    "primary_effect": {
+        "metric": "random mean error minus confidence error",
+        "random_mean_error_rate": 0.2635741935483871,
+        "confidence_error_rate": 0.19483870967741934,
+        "difference": 0.06873548387096778,
+        "difference_pp": 6.873548387096778,
+        "relative_reduction_vs_random": 0.2607822979390024
+    },
+    "exact_test": {
+        "test": "one-sided exact hypergeometric test",
+        "alternative": "less",
+        "null_hypothesis": "Retained samples follow uniform random selection without replacement.",
+        "alternative_hypothesis": "Confidence-based retention produces fewer errors than expected under random selection.",
+        "parameters": {
+            "N": 968,
+            "E": 255,
+            "n": 775,
+            "k": 151
+        },
+        "support": {
+            "minimum": 62,
+            "maximum": 255
+        },
+        "expected_retained_errors": 204.15805785123968,
+        "observed_retained_errors": 151,
+        "expected_selective_error_rate": 0.2634297520661157,
+        "observed_selective_error_rate": 0.19483870967741934,
+        "p_value": 2.3972181044590484e-20,
+        "interpretation_scope": "Conditional comparison against random selection on a fixed set of model predictions. Not evidence of generalization to other datasets or models."
+    },
+    "dataset_split": "test",
+    "predictions_sha256": "6d25143cb834b8add4c56e035e5905f0b1020b68102be1c3910159f1f564aee3",
+    "validation_checks": {
+        "confidence_selection_verified": true,
+        "equal_policy_coverage": true,
+        "random_repetitions_verified": true,
+        "no_duplicate_random_selections": true,
+        "valid_selection_ids": true,
+        "error_accounting_verified": true
+    }
+}
