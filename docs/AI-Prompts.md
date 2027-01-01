@@ -1,62 +1,85 @@
-# AI Prompt Log - Phase 4
+# AI Prompt Documentation — Phase 4
 
-## Project
+## مشخصات پژوهش
 
-Financial Sentiment Abstention
+- Project: Financial Sentiment Abstention
+- Researchers: Ilia Moshiri, Behdad Mehrnia
+- University: Shahid Beheshti University
+- AI Tool: ChatGPT
 
-## Researchers
-
-- Ilia Moshiri
-- Behdad Mehrnia
-
-## AI Tool
-
-ChatGPT
+این مستند شامل بازنویسی ساختاریافته تعاملات پژوهشی
+با هوش مصنوعی است. متن اصلی تعاملات به صورت
+جداگانه نگهداری می شود.
 
 ---
 
-## Prompt 001
+## Prompt 01 — Research Review and Phase 4 Planning
 
-### Purpose
+### هدف
 
-Reviewing previous phases and understanding Phase 4.
+بررسی انسجام مراحل پیشین پژوهش و برنامه ریزی
+برای اجرای فاز چهارم.
 
-### Prompt
+### پرامپت
 
-[Original user message]
+با توجه به پروپوزال پژوهش و مستندات فازهای اول،
+دوم و سوم، یک جمع بندی از مسئله پژوهش، روش شناسی،
+فعالیت های انجام شده و دستاوردهای مراحل پیشین
+ارائه بده.
 
----
+سپس الزامات فاز چهارم را بررسی کن و مشخص کن
+برای تبدیل طرح پژوهشی موجود به یک مقاله علمی
+مبتنی بر نتایج تجربی، چه مراحلی باید طی شوند.
 
-## Prompt 002
+یک نقشه راه منسجم برای پیاده سازی، اجرای آزمایش ها،
+تحلیل نتایج و نگارش مقاله پیشنهاد بده که با اهداف
+و محدودیت های پروپوزال مطابقت داشته باشد.
 
-### Purpose
+### خروجی
 
-Research planning and environment setup.
-
-### Prompt
-
-[Original user message]
-
----
-
-## Prompt 003
-
-### Purpose
-
-GitHub repository setup and SSH integration.
-
-### Prompt
-
-[Original user message]
+- جمع بندی فعالیت های پژوهشی مراحل پیشین
+- شناسایی الزامات و خروجی های فاز چهارم
+- تدوین نقشه راه اجرای پژوهش
+- تعیین ترتیب مراحل پیاده سازی و ارزیابی
 
 ---
 
-## Prompt 004
+## Prompt 02 — Experimental Design and Implementation Planning
 
-### Purpose
+### هدف
 
-Incremental project setup and development workflow.
+تبدیل روش شناسی تعیین شده در پروپوزال به یک
+چارچوب آزمایشی قابل پیاده سازی و بازتولیدپذیر.
 
-### Prompt
+### پرامپت
 
-[Original user message]
+بر اساس روش شناسی مشخص شده در پروپوزال، یک
+برنامه اجرایی دقیق برای ارزیابی Confidence-based
+Abstention در طبقه بندی احساسات متون مالی ارائه بده.
+
+در طراحی این برنامه، مجموعه داده Financial PhraseBank،
+روش پیش پردازش، تقسیم بندی داده ها، استخراج ویژگی
+با TF-IDF، مدل Logistic Regression و سیاست های
+ارجاع مبتنی بر اطمینان و انتخاب تصادفی را مطابق
+تنظیمات تعیین شده در پروپوزال حفظ کن.
+
+ساختار مناسب پروژه، کتابخانه های مورد نیاز Python،
+مراحل پیاده سازی، روش های اعتبارسنجی و معیارهای
+ارزیابی را مشخص کن.
+
+همچنین ملاحظات لازم برای جلوگیری از Data Leakage،
+سوگیری در ارزیابی و تغییر تنظیمات آزمایش بر اساس
+نتایج داده های آزمون را در نظر بگیر.
+
+مراحل اجرایی را به صورت مستقل و قابل بررسی تعریف
+کن تا امکان اعتبارسنجی خروجی هر مرحله و
+بازتولید نتایج نهایی فراهم باشد.
+
+### خروجی
+
+- تثبیت تنظیمات و پارامترهای آزمایش
+- تعیین ساختار پیاده سازی پروژه
+- شناسایی کتابخانه های مورد نیاز
+- تعیین الزامات بازتولیدپذیری پژوهش
+- تدوین Research Protocol
+- تعیین ملاحظات جلوگیری از Data Leakage
