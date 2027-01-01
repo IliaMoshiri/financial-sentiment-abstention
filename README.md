@@ -180,7 +180,7 @@ See [research protocol](docs/research_protocol.md) and [AI interaction documenta
 
 **Ilia Moshiri · Behdad Mehrnia**  
 Computer Engineering, Shahid Beheshti University  
-Academic research project — supervised by Dr. Moshref.
+Academic research project — supervised by Dr. Mosharraf.
 
 ## 📖 Dataset reference
 
