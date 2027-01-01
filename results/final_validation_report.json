@@ -1,0 +1,207 @@
+{
+    "overall_status": "failed",
+    "summary": {
+        "passed": 12,
+        "failed": 2,
+        "warning": 0
+    },
+    "checks": {
+        "project_structure": {
+            "status": "passed",
+            "details": {
+                "required_files_checked": 75,
+                "missing_files": [],
+                "empty_files": []
+            }
+        },
+        "frozen_inputs_and_data_leakage": {
+            "status": "passed",
+            "details": {
+                "verified_hashes": [
+                    "model_sha256",
+                    "dataset_sha256",
+                    "train_sha256",
+                    "validation_sha256",
+                    "test_sha256",
+                    "split_assignments_sha256",
+                    "model_report_sha256",
+                    "split_report_sha256",
+                    "validation_predictions_sha256",
+                    "validation_confidence_report_sha256",
+                    "validation_random_report_sha256"
+                ],
+                "test_samples": 968,
+                "checks": {
+                    "raw_dataset_verified": true,
+                    "train_and_validation_hashes_verified": true,
+                    "split_assignments_verified": true,
+                    "split_reconstruction_verified": true,
+                    "no_sample_or_sentence_overlap": true,
+                    "model_configuration_verified": true,
+                    "validation_predictions_reproduced": true,
+                    "abstention_settings_verified": true
+                },
+                "model_retrained": false,
+                "test_predictions_regenerated": false
+            }
+        },
+        "saved_test_results": {
+            "status": "passed",
+            "details": {
+                "confidence_selection_verified": true,
+                "equal_policy_coverage": true,
+                "random_repetitions_verified": true,
+                "no_duplicate_random_selections": true,
+                "valid_selection_ids": true,
+                "error_accounting_verified": true
+            }
+        },
+        "confidence_reproducibility": {
+            "status": "passed",
+            "details": {
+                "total_samples": 968,
+                "abstained_samples": 193,
+                "retained_samples": 775,
+                "identical_decisions": true
+            }
+        },
+        "random_reproducibility": {
+            "status": "failed",
+            "error_type": "AssertionError",
+            "message": "DataFrame.iloc[:, 2] (column name=\"spawn_key\") are different\n\nDataFrame.iloc[:, 2] (column name=\"spawn_key\") values are different (100.0 %)\n[index]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99]\n[left]:  <StringArray>\n[ '0',  '1',  '2',  '3',  '4',  '5',  '6',  '7',  '8',  '9', '10', '11', '12',\n '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25',\n '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38',\n '39', '40', '41', '42', '43', '44', '45', '46', '47', '48', '49', '50', '51',\n '52', '53', '54', '55', '56', '57', '58', '59', '60', '61', '62', '63', '64',\n '65', '66', '67', '68', '69', '70', '71', '72', '73', '74', '75', '76', '77',\n '78', '79', '80', '81', '82', '83', '84', '85', '86', '87', '88', '89', '90',\n '91', '92', '93', '94', '95', '96', '97', '98', '99']\nLength: 100, dtype: str\n[right]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99]\nAt positional index 0, first diff: '0' != 0"
+        },
+        "statistical_verification": {
+            "status": "passed",
+            "details": {
+                "N": 968,
+                "E": 255,
+                "n": 775,
+                "k": 151,
+                "independent_p_value": 2.3972181044590526e-20,
+                "saved_p_value": 2.3972181044590484e-20,
+                "primary_effect_pp": 6.873548387096778,
+                "statistics_verified": true
+            }
+        },
+        "comparison_table": {
+            "status": "passed",
+            "details": {
+                "comparison_rows_verified": 3
+            }
+        },
+        "risk_coverage": {
+            "status": "passed",
+            "details": {
+                "coverage_points": 6,
+                "primary_operating_point_verified": true,
+                "identical_results": true
+            }
+        },
+        "scientific_figures": {
+            "status": "passed",
+            "details": {
+                "figure_pairs_checked": 6,
+                "png_pixel_comparison": "identical",
+                "pdf_signature_check": "passed",
+                "original_figures_modified": false,
+                "pdf_visual_equivalence_verified": false
+            }
+        },
+        "high_confidence_errors": {
+            "status": "passed",
+            "details": {
+                "selected_errors": 20,
+                "identical_extracted_samples": true,
+                "quantitative_summary_verified": true
+            }
+        },
+        "qualitative_reviews": {
+            "status": "failed",
+            "error_type": "AssertionError",
+            "message": "DataFrame.iloc[:, 5] (column name=\"prob_negative\") are different\n\nDataFrame.iloc[:, 5] (column name=\"prob_negative\") values are different (100.0 %)\n[index]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]\n[left]:  [0.043201175, 0.050517604, 0.047563974, 0.036988551, 0.049748739, 0.048938681, 0.072680327, 0.031442481, 0.045055355, 0.041760349, 0.06945102, 0.055914998, 0.114535942, 0.081796129, 0.055147969, 0.063717082, 0.093563513, 0.130858296, 0.044361442, 0.055174893]\n[right]: [0.04320117505043656, 0.05051760354122991, 0.047563973771629034, 0.036988550735714804, 0.04974873877272649, 0.04893868146722768, 0.0726803272477946, 0.0314424805746584, 0.0450553553437884, 0.04176034909745166, 0.06945102039562467, 0.05591499787859974, 0.1145359419717712, 0.08179612854815212, 0.055147969496992605, 0.06371708226323619, 0.0935635131331503, 0.13085829591396814, 0.04436144230023562, 0.05517489295727744]\nAt positional index 0, first diff: 0.043201175 != 0.04320117505043656"
+        },
+        "ai_documentation": {
+            "status": "passed",
+            "details": {
+                "prompt_09_present": true,
+                "ai_assistance_disclosed": true,
+                "human_review_disclosed": true,
+                "manual_documentation_review_required": true
+            }
+        },
+        "unit_tests": {
+            "status": "passed",
+            "details": {
+                "return_code": 0,
+                "summary": [
+                    "Ran 181 tests in 11.764s",
+                    "OK"
+                ]
+            }
+        },
+        "research_artifacts_unchanged": {
+            "status": "passed",
+            "files_checked": 46,
+            "changed_files": []
+        }
+    },
+    "protected_artifact_hashes": {
+        "data/processed/cleaned.csv": "84b91692367367395de342734217a758fc6cdb96e7c6866d3a66e2d8dcde86be",
+        "data/processed/test.csv": "670d88e3fb9334f240f5772571284077cea798265be200071036605bbeca63d8",
+        "data/processed/train.csv": "0221206c0f1924971439bcfc8bc011de2e251699fafe98912bfcb8b5abac6d6f",
+        "data/processed/validation.csv": "b7fe9d3d23a8bd4d62a9470c4dea9c4ef6c93e380a9bb0e75672a80fff638526",
+        "data/README.md": "388b9d14662f4acef9738afc48b0501e6b37879c7dcca3deab2e8a55d1063939",
+        "data/Sentences_50Agree.txt": "bb1b4df6de05d50b146f87a9d4d024b69f947066445f2384f014c3564c1612c8",
+        "figures/class_coverage.pdf": "8737fb0af84e90c5c93f13e2ccdd89475c7e0243e9f22480ae7c3f20deeb9639",
+        "figures/class_coverage.png": "7209cefe3a6e7ab57d44525ee65a43a7c215db92774a7331f8619eb231559941",
+        "figures/confidence_distribution.pdf": "a693f2ce20432bc1635a76d01e101386d0f0bb8aa34091ba54b4c47d2848994a",
+        "figures/confidence_distribution.png": "1aeea0a5fdd6faf37047e78fd641f14539d938a4d31e245eb99ee9db270c7dd2",
+        "figures/confusion_matrices.pdf": "74c12a3a1c8c36fd168556074f29c03a04555cf1ec700827a664838c0392e814",
+        "figures/confusion_matrices.png": "d930b5a30847ca3f3306151463ffe42b1220aadb612c7a602c8b8ee07d86b92b",
+        "figures/error_rate_comparison.pdf": "25c15adbfef8caae13484baca88e3230c52e1887b5818a57d16f264bb9bf283e",
+        "figures/error_rate_comparison.png": "96ff82adeba4a34c02cd081c8a8c7c34bf466cfc9c9bfece0ab27c68929b5d11",
+        "figures/random_error_distribution.pdf": "95eaa209d4be86a9be0a1aaffec78ca2dac13169d44434b289eca0ad762e55e5",
+        "figures/random_error_distribution.png": "dbe770af82ceecb3a6f3c8c823c9158a35c8065fe549cb52a96ff6195775295b",
+        "figures/risk_coverage_curve.pdf": "4cfab37eb47334b3b2c8c71e56c98b6d1ccb5f7e3326f0fea76e021794eb06e1",
+        "figures/risk_coverage_curve.png": "a931d5116dd800a8182b860474ac093163b33664c29a5898b94c2a74904c9ad5",
+        "models/baseline_pipeline.joblib": "29c1592af27c660db76365897d7d48997b253d71a9147633ddea0ac9f7ac1c11",
+        "results/dataset_report.json": "b177826997ebcaf99ed2bfbfaab0581b91d70621bd907ee0ad73f462ac6fa737",
+        "results/error_analysis_report.json": "34a0fb6d9cca795cc056fae5bfa98af9b1d624370a1b7118b2bf0610570e88bc",
+        "results/error_reviews/behdad_review.csv": "6456bd847452bbe7dde8bfca36b715f79b74bcb197be4765ba22012b5fc18cee",
+        "results/error_reviews/ilia_review.csv": "13073efbde6a91a1ddfccc404d1b7b96c9faa90f6324c216c4b3d1f46500c2ee",
+        "results/high_confidence_errors.csv": "a7e2bdaecb79611a0a59d30db34b34d1ac606af4ecddf32764c8a01547fea557",
+        "results/model_report.json": "cfff339b8326ef242e1590617d626f13da11ee4c424142127221be58e9e51790",
+        "results/preprocessing_report.json": "f8eac7ec2d90e42103eb080b7f87ce8eb32aff1f675b1fa25854d1a93458112b",
+        "results/risk_coverage.csv": "4f733f36f20c08ff5a8689b3979931266b5bc6e0ce9be516e5ee065179cc3404",
+        "results/split_assignments.csv": "4251c651f6d5d721d15b457a50f008fe5c327eaf1331538386eef426147e200c",
+        "results/split_report.json": "d3ee6674cadad245e7fd843301b063a536901149c14b012cd4a0bc22c2e21536",
+        "results/test_comparison.csv": "fe4ad23b9a289aea13e8a2c401b513bb752c950e334438e148852873e52623e9",
+        "results/test_confidence_decisions.csv": "acf5d99da57dc8af0f70df392bb10e0cd8ab3f6d1cbd08de518ca293eeba492d",
+        "results/test_confidence_metrics.json": "38a7b6337497ba7705a77759ff39022cf10fbc8e9c74c7594dac77ec3db3aff3",
+        "results/test_full_metrics.json": "1df6538a8538b06799243ebf7d32bc0f1d6e4f43fa1c6394633e0d23bd660032",
+        "results/test_integrity_report.json": "d3d58affbb69402952d6285db21e40c4a8a62dbfe95a1db26d148c562a9f8342",
+        "results/test_predictions.csv": "6d25143cb834b8add4c56e035e5905f0b1020b68102be1c3910159f1f564aee3",
+        "results/test_random_metrics.json": "1fbf19bbc65ad2b7679305a3df9a1735779255b12c268a7d631ade662ed58ac9",
+        "results/test_random_runs.csv": "326bde93d4ef22c2e7bcdf1334c73c3fd6d7a5aa06b79b416234d36d7a197952",
+        "results/test_random_selections.csv": "a74688e9be681dcb1f0e22c0699bf29057d72adf77afc34bf03d04f5208bdf90",
+        "results/test_statistical_report.json": "606c34f71b06bb9b879b89d221c4b967d740bf4fff817471367ca0f112267724",
+        "results/validation_confidence_decisions.csv": "c7e0c9c7bdbb5c40f9eddb2a9d6dc2a0e002215eed2752e7734059b90ef2c88a",
+        "results/validation_confidence_metrics.json": "ccbd12d796dcaaebd9936331dce1a3dffe62fd02b7e56a6b5104f3d9216892be",
+        "results/validation_metrics.json": "c240f6689d0ee668ccadd499482daa40543374a0f6856008920015a621442fdb",
+        "results/validation_predictions.csv": "9ea0a2e0d0e39ac8b1e7c1a4c88c1717912de7bae4f23326dbcb4f2f0ff309cb",
+        "results/validation_random_metrics.json": "9ede4c084000462a5f1a1a72e6b44d0b1bc6c7b93afe6f382781db49d0edc32e",
+        "results/validation_random_runs.csv": "52c6d5fabf001085c454210b220b5d5791251c307dd8c31cd4261a612fe9ec64",
+        "results/validation_random_selections.csv": "a939f3f6ad35b6cf3106e566aefe6d4b762d03f77247310da28f89ef14b7df2c"
+    },
+    "limitations": [
+        "Reproducibility is conditional on saved predictions.",
+        "The original model was not retrained.",
+        "Test predictions were not regenerated.",
+        "No historical model hash exists from initial training.",
+        "Exact text overlap checks cannot rule out semantic duplicates.",
+        "PDF checks do not establish visual equivalence.",
+        "Human review authorship cannot be verified programmatically.",
+        "Qualitative reviews were AI-assisted.",
+        "Statistical results do not establish external generalization."
+    ]
+}

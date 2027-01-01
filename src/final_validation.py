@@ -258,9 +258,14 @@ def verify_random_reproducibility(data):
         rate=0.2
     )
 
+    expected_runs = data["random_runs"].copy()
+
+    runs["spawn_key"] = runs["spawn_key"].astype(str)
+    expected_runs["spawn_key"] = expected_runs["spawn_key"].astype(str)
+
     compare_frames(
         runs.sort_values("run"),
-        data["random_runs"].sort_values("run")
+        expected_runs.sort_values("run")
     )
 
     compare_frames(
@@ -589,9 +594,36 @@ def verify_review_file(review, errors):
     if not review["sample_id"].is_unique:
         raise ValueError("Duplicate review sample IDs.")
 
+    actual = review[errors.columns].sort_values(
+        "sample_id"
+    ).reset_index(drop=True)
+
+    expected = errors.sort_values(
+        "sample_id"
+    ).reset_index(drop=True)
+
+    probability_columns = [
+        column for column in errors.columns
+        if column.startswith("prob_")
+        or column == "confidence"
+    ]
+
+    other_columns = [
+        column for column in errors.columns
+        if column not in probability_columns
+    ]
+
     compare_frames(
-        review[errors.columns].sort_values("sample_id"),
-        errors.sort_values("sample_id")
+        actual[other_columns],
+        expected[other_columns]
+    )
+
+    np.testing.assert_allclose(
+        actual[probability_columns].to_numpy(dtype=float),
+        expected[probability_columns].to_numpy(dtype=float),
+        rtol=0,
+        atol=1e-9,
+        equal_nan=False
     )
 
     if not review["primary_category"].isin(
