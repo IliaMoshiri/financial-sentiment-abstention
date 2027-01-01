@@ -12,6 +12,7 @@ from src.experiment import run_training
 from src.abstention_experiment import run_confidence_abstention
 from src.random_experiment import run_random_abstention
 from src.final_experiment import run_final_experiment
+from src.analysis_experiment import run_analysis
 
 
 def run_validation(dataset_path):
@@ -133,7 +134,8 @@ def main():
             "train",
             "confidence",
             "random",
-            "test"
+            "test",
+            "analysis"
         ],
         default="validate"
     )
@@ -145,6 +147,10 @@ def main():
     )
 
     args = parser.parse_args()
+
+    if args.stage == "analysis":
+        run_analysis()
+        return
 
     if args.stage == "test":
         if args.model is None:
