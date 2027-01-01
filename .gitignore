@@ -1,24 +1,37 @@
-# Virtual environment
+# Python environment
 .venv/
-
-# Python cache
+venv/
 __pycache__/
 *.py[cod]
 
-# IDE settings
+# IDE configuration
 .vscode/
+.idea/
 
-# Dataset files
+# Local dataset
 data/*
 !data/README.md
 
-# Temporary files
+# Trained model artifacts
+models/
+
+# Dataset-derived text
+results/high_confidence_errors.csv
+results/error_reviews/
+
+# Local credentials
+.env
+.env.*
+
+# Temporary and system files
 *.tmp
+*.log
+~$*
 .DS_Store
 Thumbs.db
 
-# Environment variables
-.env
-
-# Trained model artifacts
-models/
+# Python tool caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
