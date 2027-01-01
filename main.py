@@ -9,6 +9,7 @@ from src.validation import generate_dataset_report, save_report
 from src.preprocessing import preprocess_dataset
 from src.splitting import split_dataset, generate_split_report
 from src.experiment import run_training
+from src.abstention_experiment import run_confidence_abstention
 
 
 def run_validation(dataset_path):
@@ -124,11 +125,20 @@ def main():
 
     parser.add_argument(
         "--stage",
-        choices=["validate", "preprocess", "train"],
+        choices=[
+            "validate",
+            "preprocess",
+            "train",
+            "confidence"
+        ],
         default="validate"
     )
 
     args = parser.parse_args()
+
+    if args.stage == "confidence":
+        run_confidence_abstention()
+        return
 
     if args.stage == "train":
         run_training()
