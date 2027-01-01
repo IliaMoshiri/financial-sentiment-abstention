@@ -8,6 +8,7 @@ from src.dataset import load_dataset
 from src.validation import generate_dataset_report, save_report
 from src.preprocessing import preprocess_dataset
 from src.splitting import split_dataset, generate_split_report
+from src.experiment import run_training
 
 
 def run_validation(dataset_path):
@@ -123,11 +124,15 @@ def main():
 
     parser.add_argument(
         "--stage",
-        choices=["validate", "preprocess"],
+        choices=["validate", "preprocess", "train"],
         default="validate"
     )
 
     args = parser.parse_args()
+
+    if args.stage == "train":
+        run_training()
+        return
 
     data, report = run_validation(args.dataset)
 

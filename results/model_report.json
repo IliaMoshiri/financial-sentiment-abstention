@@ -1,0 +1,16 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "training_samples": 2901,
+    "validation_samples": 967,
+    "number_of_features": 39828,
+    "classes": [
+        "negative",
+        "neutral",
+        "positive"
+    ],
+    "regularization": "L2",
+    "tfidf_parameters": {
+        "analyzer": "word",
+        "binary": false,
+        "decode_error": "strict",
+        "dtype": 
