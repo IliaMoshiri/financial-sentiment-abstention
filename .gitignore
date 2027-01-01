@@ -10,7 +10,7 @@ __pycache__/
 
 # Dataset files
 data/*
-!data/.gitkeep
+!data/README.md
 
 # Temporary files
 *.tmp
