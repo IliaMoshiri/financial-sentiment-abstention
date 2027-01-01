@@ -1,0 +1,103 @@
+{
+    "total_predictions": 968,
+    "total_errors": 255,
+    "selected_high_confidence_errors": 20,
+    "selected_retained_errors": 20,
+    "selected_abstained_errors": 0,
+    "correct_confidence_statistics": {
+        "count": 713,
+        "mean": 0.6938745866309034,
+        "median": 0.7086289716879939,
+        "minimum": 0.34318906977897146,
+        "maximum": 0.9602494593837306
+    },
+    "incorrect_confidence_statistics": {
+        "count": 255,
+        "mean": 0.582314344265866,
+        "median": 0.5716928760538145,
+        "minimum": 0.344420582161801,
+        "maximum": 0.8676278005595242
+    },
+    "selected_error_transitions": [
+        {
+            "true_label": "negative",
+            "predicted_label": "neutral",
+            "count": 5
+        },
+        {
+            "true_label": "positive",
+            "predicted_label": "neutral",
+            "count": 15
+        }
+    ],
+    "proposed_error_categories": {
+        "semantic_ambiguity": "Ambiguous sentiment or multiple plausible interpretations.",
+        "financial_terminology": "Financial terminology requiring domain knowledge.",
+        "mixed_sentiment": "Positive and negative signals within the same sentence.",
+        "context_dependency": "Sentiment depends on missing external context.",
+        "negation_or_comparison": "Negation, contrast or comparative expressions.",
+        "lexical_representation": "Possible limitation of lexical TF-IDF representation.",
+        "possible_label_ambiguity": "The reference label may have an alternative interpretation.",
+        "other": "Other plausible explanation.",
+        "uncertain": "Insufficient evidence to assign a category."
+    },
+    "category_source": "AI-assisted proposed framework",
+    "human_review_status": "pending",
+    "verified_qualitative_findings": [],
+    "interpretation": "Error categories are candidate explanations, not established causal findings.",
+    "quantitative_analysis": {
+        "full_error_rate": 0.2634297520661157,
+        "confidence_error_rate": 0.19483870967741934,
+        "random_mean_error_rate": 0.2635741935483871,
+        "primary_effect_pp": 6.873548387096778,
+        "absolute_error_reduction_pp": 6.859104238869635,
+        "full_macro_f1": 0.6095526863433954,
+        "retained_macro_f1": 0.6456525241669339,
+        "macro_f1_change": 0.03609983782353843,
+        "fraction_of_errors_referred": 0.40784313725490196,
+        "class_coverage_gap_pp": 37.71613366870283,
+        "class_analysis": {
+            "negative": {
+                "full_samples": 121,
+                "retained_samples": 64,
+                "confidence_coverage": 0.5289256198347108,
+                "random_mean_coverage": 0.8036363636363636,
+                "coverage_difference_pp": -27.471074380165284,
+                "full_recall": 0.2892561983471074,
+                "retained_recall": 0.296875,
+                "correct_retained_fraction_of_original_class": 0.15702479338842976
+            },
+            "neutral": {
+                "full_samples": 575,
+                "retained_samples": 521,
+                "confidence_coverage": 0.9060869565217391,
+                "random_mean_coverage": 0.7991826086956522,
+                "coverage_difference_pp": 10.690434782608694,
+                "full_recall": 0.9652173913043478,
+                "retained_recall": 0.9942418426103646,
+                "correct_retained_fraction_of_original_class": 0.9008695652173913
+            },
+            "positive": {
+                "full_samples": 272,
+                "retained_samples": 190,
+                "confidence_coverage": 0.6985294117647058,
+                "random_mean_coverage": 0.8023161764705883,
+                "coverage_difference_pp": -10.378676470588244,
+                "full_recall": 0.4522058823529412,
+                "retained_recall": 0.45789473684210524,
+                "correct_retained_fraction_of_original_class": 0.31985294117647056
+            }
+        },
+        "interpretation_scope": "Metrics describe a fixed model and held-out test set. Retained classification metrics are conditional on the selected subset."
+    },
+    "predictions_sha256": "6d25143cb834b8add4c56e035e5905f0b1020b68102be1c3910159f1f564aee3",
+    "test_sha256": "670d88e3fb9334f240f5772571284077cea798265be200071036605bbeca63d8",
+    "validation_checks": {
+        "confidence_selection_verified": true,
+        "equal_policy_coverage": true,
+        "random_repetitions_verified": true,
+        "no_duplicate_random_selections": true,
+        "valid_selection_ids": true,
+        "error_accounting_verified": true
+    }
+}
