@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Dataset files
+data/*
+!data/.gitkeep
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
