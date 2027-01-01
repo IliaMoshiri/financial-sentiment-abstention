@@ -11,6 +11,7 @@ from src.splitting import split_dataset, generate_split_report
 from src.experiment import run_training
 from src.abstention_experiment import run_confidence_abstention
 from src.random_experiment import run_random_abstention
+from src.final_experiment import run_final_experiment
 
 
 def run_validation(dataset_path):
@@ -131,12 +132,23 @@ def main():
             "preprocess",
             "train",
             "confidence",
-            "random"
+            "random",
+            "test"
         ],
         default="validate"
     )
 
     args = parser.parse_args()
+
+    if args.stage == "test":
+        if args.model is None:
+            parser.error("--model is required for test evaluation")
+
+        run_final_experiment(
+            model_path=args.model,
+            dataset_path=args.dataset
+        )
+        return
 
     if args.stage == "random":
         run_random_abstention()
