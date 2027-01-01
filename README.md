@@ -176,6 +176,13 @@ Verification checks the frozen inputs, exact split overlap, saved predictions, r
 
 See [research protocol](docs/research_protocol.md) and [AI interaction documentation](docs/AI-Prompts.md).
 
+## 📄 Research Documents
+
+- [Scientific Research Paper](docs/Research-Paper.pdf)
+- [AI Limitations Report](docs/AI-Limitation-Report.pdf)
+- [Research Protocol](docs/research_protocol.md)
+- [AI Prompt Documentation](docs/AI-Prompts.md)
+
 ## 👥 Researchers
 
 **Ilia Moshiri · Behdad Mehrnia**  
