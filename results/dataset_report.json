@@ -1,0 +1,24 @@
+{
+    "dataset": "Financial PhraseBank",
+    "version": "1.0",
+    "configuration": "Sentences_50Agree",
+    "file_name": "Sentences_50Agree.txt",
+    "sha256": "bb1b4df6de05d50b146f87a9d4d024b69f947066445f2384f014c3564c1612c8",
+    "encoding": "iso-8859-1",
+    "total_raw_lines": 4846,
+    "valid_records": 4846,
+    "invalid_records": 0,
+    "class_distribution": {
+        "negative": 604,
+        "neutral": 2879,
+        "positive": 1363
+    },
+    "class_percentages": {
+        "negative": 12.4639,
+        "neutral": 59.4098,
+        "positive": 28.1263
+    },
+    "exact_duplicate_records": 6,
+    "conflicting_label_texts": 2,
+    "invalid_record_details": []
+}
