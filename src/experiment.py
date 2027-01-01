@@ -19,6 +19,33 @@ def file_sha256(path):
     ).hexdigest()
 
 
+def serialize_parameters(parameters):
+    """Convert estimator parameters to JSON-safe values."""
+
+    def convert(value):
+        if isinstance(value, type):
+            return f"{value.__module__}.{value.__name__}"
+
+        if isinstance(value, np.generic):
+            return convert(value.item())
+
+        if isinstance(value, float) and not np.isfinite(value):
+            return str(value)
+
+        if isinstance(value, (tuple, list)):
+            return [convert(item) for item in value]
+
+        if isinstance(value, dict):
+            return {
+                key: convert(item)
+                for key, item in value.items()
+            }
+
+        return value
+
+    return convert(parameters)
+
+
 def generate_model_report(pipeline, train_data,
                           validation_data):
 
@@ -32,8 +59,14 @@ def generate_model_report(pipeline, train_data,
         "number_of_features": len(vectorizer.vocabulary_),
         "classes": classifier.classes_.tolist(),
         "regularization": "L2",
-        "tfidf_parameters": vectorizer.get_params(),
-        "classifier_parameters": classifier.get_params(),
+        "tfidf_parameters": serialize_parameters(
+            vectorizer.get_params()
+        ),
+        "classifier_parameters": serialize_parameters(
+            classifier.get_params()
+        ),
+        "effective_C": 1.0,
+        "effective_alpha": 1.0,
         "training_iterations": classifier.n_iter_.tolist(),
         "library_versions": {
             "python": platform.python_version(),

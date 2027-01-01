@@ -24,18 +24,23 @@ def build_pipeline():
     )
 
     classifier_params = {
-        "C": 1.0,
         "max_iter": 2000,
         "solver": "lbfgs",
         "class_weight": None,
         "random_state": RANDOM_STATE
     }
 
-    # Handle changes to regularization parameters
     parameters = inspect.signature(
         LogisticRegression
     ).parameters
 
+    # Regularization strength compatibility
+    if "alpha" in parameters:
+        classifier_params["alpha"] = 1.0
+    else:
+        classifier_params["C"] = 1.0
+
+    # L2 penalty compatibility
     penalty = parameters.get("penalty")
 
     if penalty is None or penalty.default == "deprecated":

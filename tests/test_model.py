@@ -3,6 +3,10 @@ import unittest
 import numpy as np
 import pandas as pd
 
+import json
+
+from src.experiment import serialize_parameters
+
 from src.model import (
     build_pipeline,
     train_model,
@@ -59,7 +63,12 @@ class TestModel(unittest.TestCase):
         self.assertTrue(vectorizer.smooth_idf)
         self.assertFalse(vectorizer.sublinear_tf)
 
-        self.assertEqual(classifier.C, 1.0)
+        params = classifier.get_params()
+        if "alpha" in params:
+            self.assertEqual(params["alpha"], 1.0)
+        else:
+            self.assertEqual(params["C"], 1.0)
+
         self.assertEqual(classifier.max_iter, 2000)
         self.assertEqual(classifier.solver, "lbfgs")
         self.assertIsNone(classifier.class_weight)
@@ -210,6 +219,14 @@ class TestModel(unittest.TestCase):
             second,
             atol=1e-8
         )
+
+    def test_parameter_serialization(self):
+        for estimator in self.pipeline.named_steps.values():
+            params = serialize_parameters(
+                estimator.get_params()
+            )
+
+            json.dumps(params, allow_nan=False)
 
 
 if __name__ == "__main__":
