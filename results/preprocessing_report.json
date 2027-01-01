@@ -1,0 +1,42 @@
+{
+    "input_records": 4846,
+    "output_records": 4836,
+    "normalized_records": 29,
+    "removed_records": 10,
+    "removed_invalid_records": 0,
+    "removed_conflicting_records": 4,
+    "conflicting_unique_texts": 2,
+    "removed_duplicate_records": 6,
+    "class_distribution_before": {
+        "negative": 604,
+        "neutral": 2879,
+        "positive": 1363
+    },
+    "class_distribution_after": {
+        "negative": 604,
+        "neutral": 2871,
+        "positive": 1361
+    },
+    "removed_sample_ids": {
+        "invalid": [],
+        "conflicting": [
+            79,
+            80,
+            789,
+            790
+        ],
+        "duplicate": [
+            1100,
+            1417,
+            2397,
+            2568,
+            3095,
+            3207
+        ]
+    },
+    "raw_records": 4846,
+    "invalid_at_loading": 0,
+    "invalid_line_numbers": [],
+    "total_removed_from_raw": 10,
+    "source_sha256": "bb1b4df6de05d50b146f87a9d4d024b69f947066445f2384f014c3564c1612c8"
+}

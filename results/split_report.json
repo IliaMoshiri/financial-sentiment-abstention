@@ -1,0 +1,60 @@
+{
+    "random_state": 42,
+    "method": "two-stage stratified split",
+    "total_records": 4836,
+    "target_ratios": {
+        "train": 0.6,
+        "validation": 0.2,
+        "test": 0.2
+    },
+    "splits": {
+        "train": {
+            "records": 2901,
+            "percentage": 59.9876,
+            "class_distribution": {
+                "negative": 362,
+                "neutral": 1722,
+                "positive": 817
+            },
+            "class_percentages": {
+                "negative": 12.4785,
+                "neutral": 59.3588,
+                "positive": 28.1627
+            }
+        },
+        "validation": {
+            "records": 967,
+            "percentage": 19.9959,
+            "class_distribution": {
+                "negative": 121,
+                "neutral": 574,
+                "positive": 272
+            },
+            "class_percentages": {
+                "negative": 12.5129,
+                "neutral": 59.3588,
+                "positive": 28.1282
+            }
+        },
+        "test": {
+            "records": 968,
+            "percentage": 20.0165,
+            "class_distribution": {
+                "negative": 121,
+                "neutral": 575,
+                "positive": 272
+            },
+            "class_percentages": {
+                "negative": 12.5,
+                "neutral": 59.4008,
+                "positive": 28.0992
+            }
+        }
+    },
+    "validation_checks": {
+        "no_sample_id_overlap": true,
+        "complete_sample_coverage": true,
+        "no_sentence_overlap": true
+    },
+    "source_sha256": "bb1b4df6de05d50b146f87a9d4d024b69f947066445f2384f014c3564c1612c8"
+}
